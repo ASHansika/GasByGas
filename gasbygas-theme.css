@@ -1,0 +1,203 @@
+/* =========================================================
+   GASBYGAS SHARED THEME
+   Link this AFTER each page's own stylesheet so it wins:
+   <link rel="stylesheet" href="gasbygas-theme.css">
+   ========================================================= */
+
+:root {
+    --gbg-navy: #07366d;
+    --gbg-navy-deep: #052b58;
+    --gbg-navy-mid: #064b91;
+    --gbg-text: #092b52;
+    --gbg-muted: #414d5c;
+    --gbg-amber: #f5a900;
+    --gbg-amber-light: #ffbd24;
+    --gbg-teal: #0b9b8a;
+    --gbg-bg: #f5f7fb;
+    --gbg-white: #ffffff;
+    --gbg-border: #cbd3df;
+}
+
+/* ---------- PAGE BACKGROUND ---------- */
+body {
+    background: var(--gbg-bg);
+    background-image: none;
+    color: var(--gbg-text);
+    font-family: Arial, Helvetica, sans-serif;
+}
+
+/* ---------- NAVIGATION ---------- */
+.nav-bar {
+    background: var(--gbg-white);
+    box-shadow: 0 3px 12px rgba(0, 0, 0, 0.08);
+}
+
+.nav-bar .nav-links a {
+    color: var(--gbg-text);
+    font-weight: 600;
+    text-decoration: none;
+}
+
+.nav-bar .nav-links a:hover {
+    color: var(--gbg-amber);
+}
+
+/* ---------- HERO / HEADER ---------- */
+header {
+    background:
+        radial-gradient(circle at 85% 15%, rgba(245, 169, 0, 0.45), transparent 38%),
+        radial-gradient(circle at 10% 90%, rgba(11, 155, 138, 0.35), transparent 40%),
+        linear-gradient(135deg, var(--gbg-navy-mid), var(--gbg-navy-deep));
+}
+
+header .title { color: var(--gbg-white); }
+header .sub_title { color: var(--gbg-amber-light); }
+header .p { color: #e6eefa; }
+
+/* ---------- HEADINGS ---------- */
+.title,
+h1, h2 {
+    color: var(--gbg-navy);
+}
+
+/* ---------- CARDS AND FORM CONTAINERS ---------- */
+.Gas_Requests_container,
+.token-card,
+.form-container,
+.login-container,
+.signup-container,
+.card {
+    background: var(--gbg-white);
+    border-radius: 17px;
+    border-top: 6px solid var(--gbg-amber);
+    box-shadow: 0 10px 25px rgba(0, 0, 0, 0.12);
+}
+
+/* ---------- FORMS ---------- */
+label {
+    color: var(--gbg-navy);
+    font-weight: bold;
+}
+
+input[type="text"],
+input[type="email"],
+input[type="password"],
+input[type="number"],
+input[type="date"],
+input[type="tel"],
+select,
+textarea {
+    background: var(--gbg-white);
+    color: var(--gbg-text);
+    border: 1.5px solid var(--gbg-border);
+    border-radius: 10px;
+    padding: 12px;
+    transition: border-color 0.2s, box-shadow 0.2s;
+}
+
+input:focus,
+select:focus,
+textarea:focus {
+    outline: none;
+    border-color: var(--gbg-amber);
+    box-shadow: 0 0 0 3px rgba(245, 169, 0, 0.25);
+}
+
+input[readonly] {
+    background: #eef2f8;
+    color: var(--gbg-muted);
+}
+
+/* ---------- BUTTONS ---------- */
+button,
+input[type="submit"],
+.btn_request,
+.portal-btn {
+    background: var(--gbg-navy);
+    color: var(--gbg-white);
+    border: none;
+    border-radius: 30px;
+    padding: 12px 26px;
+    font-weight: bold;
+    cursor: pointer;
+    text-decoration: none;
+    transition: 0.3s;
+}
+
+button:hover,
+input[type="submit"]:hover,
+.btn_request:hover,
+.portal-btn:hover {
+    background: var(--gbg-amber);
+    color: var(--gbg-navy-deep);
+}
+
+/* Secondary buttons (Clear / Reset) */
+button[type="reset"] {
+    background: transparent;
+    color: var(--gbg-navy);
+    border: 2px solid var(--gbg-navy);
+}
+
+button[type="reset"]:hover {
+    background: var(--gbg-navy);
+    color: var(--gbg-white);
+}
+
+/* Amber call-to-action buttons */
+.Login_signup,
+.Gas_Requests,
+.search {
+    background: var(--gbg-amber);
+    color: var(--gbg-navy-deep);
+}
+
+.Login_signup:hover,
+.Gas_Requests:hover,
+.search:hover {
+    background: var(--gbg-white);
+    color: var(--gbg-navy-deep);
+}
+
+/* ---------- TABLES ---------- */
+table {
+    width: 100%;
+    border-collapse: collapse;
+    background: var(--gbg-white);
+    border-radius: 12px;
+    overflow: hidden;
+    box-shadow: 0 6px 16px rgba(0, 0, 0, 0.08);
+}
+
+th {
+    background: var(--gbg-navy);
+    color: var(--gbg-white);
+    font-weight: bold;
+}
+
+table, th, td {
+    border: 1px solid #dfe5ee;
+}
+
+th, td {
+    padding: 12px;
+    text-align: left;
+}
+
+tr:nth-child(even) {
+    background: var(--gbg-bg);
+}
+
+tr:hover {
+    background: #fff4d6;
+}
+
+/* ---------- FOOTER ---------- */
+footer {
+    background: var(--gbg-navy-deep);
+    border-top: 6px solid var(--gbg-amber);
+}
+
+footer p {
+    color: var(--gbg-white);
+}

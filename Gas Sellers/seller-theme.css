@@ -1,0 +1,222 @@
+@import url("../gasbygas-theme.css");
+
+html body {
+    min-height: 100%;
+    background: var(--gbg-bg);
+    color: var(--gbg-text);
+    font-family: Arial, Helvetica, sans-serif;
+}
+
+html body.seller-form-page {
+    height: auto;
+    min-height: 100vh;
+    overflow-x: hidden;
+    overflow-y: auto;
+}
+
+html body header {
+    background:
+        radial-gradient(circle at 85% 15%, rgba(245, 169, 0, 0.35), transparent 38%),
+        radial-gradient(circle at 10% 90%, rgba(11, 155, 138, 0.3), transparent 40%),
+        linear-gradient(135deg, var(--gbg-navy-mid), var(--gbg-navy-deep));
+    color: var(--gbg-white);
+    border-bottom: 5px solid var(--gbg-amber);
+    box-sizing: border-box;
+}
+
+html body header h1,
+html body header h2,
+html body header .container h1,
+html body header .container h2 {
+    color: var(--gbg-white);
+}
+
+html body .login-container,
+html body .signup-container,
+html body .reset-container,
+html body .registration-container,
+html body .filter-form {
+    background: var(--gbg-white);
+    color: var(--gbg-text);
+    border: 1px solid var(--gbg-border);
+    border-top: 5px solid var(--gbg-amber);
+    border-radius: 14px;
+    box-shadow: 0 10px 25px rgba(5, 43, 88, 0.12);
+    box-sizing: border-box;
+}
+
+html body .signup-container:hover {
+    background: var(--gbg-white);
+    border-color: var(--gbg-amber);
+    transform: none;
+}
+
+html body .login-container,
+html body .signup-container,
+html body .reset-container {
+    width: calc(100% - 32px);
+    max-width: 440px;
+}
+
+html body .registration-container {
+    width: calc(100% - 32px);
+    max-width: 620px;
+}
+
+html body .login-container h2,
+html body .signup-container h2,
+html body .reset-container h2,
+html body .registration-container h2 {
+    color: var(--gbg-navy);
+}
+
+html body form label {
+    color: var(--gbg-navy);
+    font-weight: 700;
+}
+
+html body .input-container label {
+    margin: 0 0 6px;
+}
+
+html body form input:not([type="hidden"]):not([type="checkbox"]):not([type="radio"]),
+html body form select,
+html body form textarea {
+    box-sizing: border-box;
+    background: var(--gbg-white);
+    color: var(--gbg-text);
+    border: 1.5px solid var(--gbg-border);
+    border-radius: 9px;
+    font-family: Arial, Helvetica, sans-serif;
+    transition: border-color 0.2s, box-shadow 0.2s;
+}
+
+html body form .input-container input,
+html body form .input-container select,
+html body form .input-container textarea {
+    padding: 12px 40px 12px 12px;
+}
+
+html body .login-container form input:not([type="hidden"]):not([type="checkbox"]):not([type="radio"]),
+html body .signup-container form input:not([type="hidden"]):not([type="checkbox"]):not([type="radio"]),
+html body .reset-container form input {
+    width: 100%;
+    margin: 8px 0;
+}
+
+html body .filter-form form {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    gap: 12px;
+}
+
+html body .filter-form input {
+    flex: 1 1 160px;
+    min-width: 0;
+    margin: 0;
+}
+
+html body form input:focus,
+html body form select:focus,
+html body form textarea:focus {
+    outline: none;
+    border-color: var(--gbg-amber);
+    box-shadow: 0 0 0 3px rgba(245, 169, 0, 0.22);
+}
+
+html body form button:not(.toggle-btn),
+html body form input[type="submit"] {
+    background: var(--gbg-navy);
+    color: var(--gbg-white);
+    border: 0;
+    border-radius: 30px;
+    padding: 12px 24px;
+    font-family: Arial, Helvetica, sans-serif;
+    font-weight: 700;
+    cursor: pointer;
+    transition: background-color 0.2s, color 0.2s, transform 0.2s;
+}
+
+html body form button:not(.toggle-btn):hover,
+html body form input[type="submit"]:hover {
+    background: var(--gbg-amber);
+    color: var(--gbg-navy-deep);
+}
+
+html body .login-container form > button,
+html body .signup-container form > button,
+html body .reset-container form > button {
+    width: 100%;
+}
+
+html body form .buttons {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 12px;
+    margin: 20px 0 12px;
+}
+
+html body form .buttons button,
+html body form .buttons .save-button,
+html body form .buttons .update-button,
+html body form .buttons .delete-button,
+html body form .buttons .send-button {
+    flex: 1 1 120px;
+    width: auto;
+    min-width: 0;
+    margin: 0;
+}
+
+html body .login-container form a {
+    display: block;
+    margin: 12px 0 0;
+    color: var(--gbg-navy);
+    font-size: 1rem;
+    text-align: center;
+}
+
+html body .login-container form a:hover {
+    color: var(--gbg-amber);
+}
+
+html body .signup-container .input-container input,
+html body .signup-container .password-container input {
+    width: 100%;
+}
+
+html body .filter-form button {
+    margin: 0;
+}
+
+html body .error,
+html body .error-message {
+    color: #a12622;
+}
+
+html body .success,
+html body .success-message {
+    color: #075f54;
+    background: #e4f5f1;
+    border-color: var(--gbg-teal);
+}
+
+@media (max-width: 600px) {
+    html body header {
+        padding: 18px 12px;
+        font-size: 1.1rem;
+    }
+
+    html body .login-container,
+    html body .signup-container,
+    html body .reset-container,
+    html body .registration-container {
+        margin-left: auto;
+        margin-right: auto;
+        padding: 18px;
+    }
+
+    html body form .buttons button {
+        flex-basis: 100%;
+    }
+}

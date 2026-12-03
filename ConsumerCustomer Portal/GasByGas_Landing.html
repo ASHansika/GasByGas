@@ -1,0 +1,405 @@
+<!DOCTYPE html>
+<html lang="en">
+
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="GasByGas_Landing_Style.css">
+    <title>GasByGas</title>
+
+    <style>
+        /* ===== GASBYGAS THEME ===== */
+        body {
+            background: #f5f7fb;
+            color: #092b52;
+        }
+
+        /* NAVIGATION BAR */
+        .nav-bar {
+            background: #ffffff;
+            box-shadow: 0 3px 12px rgba(0,0,0,0.08);
+            position: relative;
+            z-index: 10;
+        }
+
+        .nav-bar .nav-links a {
+            color: #092b52;
+            font-weight: 600;
+        }
+
+        .nav-bar .nav-links a:hover {
+            color: #f5a900;
+        }
+
+        /* BACK BUTTON (where the search bar used to be) */
+        .back-btn {
+            display: inline-block;
+            background: #f5a900;
+            color: #082c55;
+            padding: 10px 22px;
+            border-radius: 30px;
+            text-decoration: none;
+            font-size: 15px;
+            font-weight: bold;
+            font-family: Arial, Helvetica, sans-serif;
+            white-space: nowrap;
+            transition: 0.3s;
+        }
+
+        .back-btn:hover {
+            background: #07366d;
+            color: #ffffff;
+        }
+
+        .back-btn:focus-visible {
+            outline: 3px solid #07366d;
+            outline-offset: 2px;
+        }
+
+        /* HERO: navy gradient with amber glow and a wave edge */
+        header {
+            position: relative;
+            overflow: hidden;
+            height: auto;
+            min-height: 460px;
+            padding: 80px 8% 140px;
+            text-align: center;
+            background:
+                radial-gradient(circle at 85% 15%, rgba(245,169,0,0.45), transparent 38%),
+                radial-gradient(circle at 10% 90%, rgba(11,155,138,0.35), transparent 40%),
+                linear-gradient(135deg, #064b91, #052b58);
+        }
+
+        header .title {
+            color: #ffffff;
+            font-size: 62px;
+            font-weight: 800;
+            margin-bottom: 14px;
+        }
+
+        header .title::after {
+            content: "";
+            display: block;
+            width: 140px;
+            height: 5px;
+            background: #f5a900;
+            border-radius: 5px;
+            margin: 14px auto 0;
+        }
+
+        header .sub_title {
+            color: #ffbd24;
+            font-style: italic;
+            margin: 22px 0 14px;
+        }
+
+        header .p {
+            color: #e6eefa;
+            max-width: 720px;
+            margin: 0 auto 30px;
+            line-height: 1.7;
+        }
+
+        header .Login_signup {
+            background: #f5a900;
+            color: #082c55;
+            font-weight: bold;
+            font-size: 17px;
+            border: none;
+            border-radius: 30px;
+            padding: 15px 34px;
+            cursor: pointer;
+            box-shadow: 0 8px 20px rgba(0,0,0,0.3);
+            transition: 0.3s;
+        }
+
+        header .Login_signup:hover {
+            background: #ffffff;
+            color: #082c55;
+            transform: translateY(-3px);
+        }
+
+        .hero-wave {
+            position: absolute;
+            left: 0;
+            bottom: -1px;
+            width: 100%;
+            height: 70px;
+            display: block;
+        }
+
+        /* SECTION TITLES with amber underline */
+        .services_title,
+        .About_title,
+        .Contact_title,
+        .steps-title {
+            color: #07366d;
+            text-align: center;
+        }
+
+        .services_title::after,
+        .About_title::after,
+        .Contact_title::after,
+        .steps-title::after {
+            content: "";
+            display: block;
+            width: 90px;
+            height: 4px;
+            background: #f5a900;
+            border-radius: 4px;
+            margin: 12px auto 0;
+        }
+
+        .services { background: #f5f7fb; }
+        .About    { background: #ffffff; }
+        .Contact  { background: #f5f7fb; }
+
+        .About_p,
+        .Contact_p {
+            color: #414d5c;
+        }
+
+        /* FLIP CARDS: white front with amber top, navy back */
+        .flip-card-front,
+        .flip-card-back {
+            border-radius: 17px;
+            box-shadow: 0 10px 25px rgba(0,0,0,0.15);
+        }
+
+        .flip-card-front {
+            background: #ffffff;
+            color: #07366d;
+            border-top: 6px solid #f5a900;
+        }
+
+        .flip-card-front .title {
+            color: #07366d;
+            font-weight: bold;
+        }
+
+        .flip-card-back {
+            background: linear-gradient(135deg, #064b91, #052b58);
+            color: #ffffff;
+        }
+
+        /* HOW IT WORKS */
+        .steps {
+            background: #ffffff;
+            padding: 60px 5%;
+        }
+
+        .steps-grid {
+            display: grid;
+            grid-template-columns: repeat(3, 1fr);
+            gap: 28px;
+            max-width: 1000px;
+            margin: 40px auto 0;
+        }
+
+        .step {
+            background: #f5f7fb;
+            border-radius: 17px;
+            padding: 28px 22px;
+            text-align: center;
+            box-shadow: 0 6px 16px rgba(0,0,0,0.08);
+        }
+
+        .step-num {
+            width: 46px;
+            height: 46px;
+            margin: 0 auto 14px;
+            border-radius: 50%;
+            background: #f5a900;
+            color: #082c55;
+            font-size: 20px;
+            font-weight: bold;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+        }
+
+        .step h3 {
+            color: #07366d;
+            margin-bottom: 8px;
+            font-size: 19px;
+        }
+
+        .step p {
+            color: #414d5c;
+            font-size: 15px;
+            line-height: 1.6;
+        }
+
+        /* CONTACT ICONS */
+        .C_icon img {
+            background: #ffffff;
+            border-radius: 50%;
+            padding: 10px;
+            box-shadow: 0 6px 14px rgba(0,0,0,0.15);
+            transition: transform 0.3s;
+        }
+
+        .C_icon img:hover {
+            transform: translateY(-5px);
+        }
+
+        /* FOOTER */
+        footer {
+            background: #052b58;
+            border-top: 6px solid #f5a900;
+        }
+
+        footer p {
+            color: #ffffff;
+        }
+
+        @media (max-width: 800px) {
+            .steps-grid { grid-template-columns: 1fr; }
+            header .title { font-size: 42px; }
+            header { padding: 60px 6% 120px; }
+        }
+    </style>
+
+</head>
+<body>
+        <nav class="nav-bar">
+            <div class="logo">
+            </div>
+            <div class="nav-links">
+                <ul>
+                    <li><a href="GasByGas_Home.html">Login & signup</a></li>
+                    <li><a href="#Services">Services</a></li>
+                    <li><a href="#About">About</a></li>
+                    <li><a href="#Contact">Contact</a></li>
+                </ul>
+            </div>
+            <div class="back-wrap">
+                <a href="../landingMain.php" class="back-btn">← Back</a>
+            </div>
+        </nav>
+        <header>
+            <h1 class="title">GasByGas</h1>
+            <h2 class="sub_title">"Seamless LP Gas Distribution at Your Fingertips"</h2>
+            <p class="p">GasByGas makes gas requests and deliveries effortless. Track your orders, manage tokens, and stay notified with our user-friendly platform.</p>
+            <a href="GasByGas_Home.html">
+                <button class="Login_signup">Login or signup</button>
+            </a>
+            <svg class="hero-wave" viewBox="0 0 1440 70" preserveAspectRatio="none" aria-hidden="true">
+                <path d="M0,40 C240,80 480,0 720,30 C960,60 1200,70 1440,20 L1440,70 L0,70 Z" fill="#f5f7fb"></path>
+            </svg>
+    </header>
+    <section class="services" id="Services">
+        <h1 class="services_title">Our Services</h1>
+        <div class="flip-card">
+            <div class="flip-card-inner">
+                <div class="flip-card-front">
+                    <p class="title">Easy Gas Requests</p>
+                    <p><img src="Pictures/Easy Gas Requests.png" alt=""></p>
+                </div>
+                <div class="flip-card-back">
+                    <p>Request gas cylinders effortlessly from nearby outlets with just a few clicks.</p>
+                </div>
+            </div>
+        </div>
+        <div class="flip-card">
+            <div class="flip-card-inner">
+                <div class="flip-card-front">
+                    <p class="title">Real-Time Notifications</p>
+                    <p><img src="Pictures/Real-Time Notifications.jpg" alt=""></p>
+                </div>
+                <div class="flip-card-back">
+                    <p>Receive instant SMS or email updates about your gas requests and delivery schedules.</p>
+                </div>
+            </div>
+        </div>
+        <div class="flip-card">
+            <div class="flip-card-inner">
+                <div class="flip-card-front">
+                    <p class="title">Token Management</p>
+                    <p><img src="Pictures/Token Management.png" alt=""></p>
+                </div>
+                <div class="flip-card-back">
+                    <p>Track and manage your gas request tokens for easy pickup and transparency.</p>
+                </div>
+            </div>
+        </div>
+        <div class="flip-card">
+            <div class="flip-card-inner">
+                <div class="flip-card-front">
+                    <p class="title">User-Friendly Registration</p>
+                    <p><img src="Pictures/User-Friendly Registration.png" alt=""></p>
+                </div>
+                <div class="flip-card-back">
+                    <p>Register securely with your NIC, phone number, or email for a hassle-free experience.</p>
+                </div>
+            </div>
+        </div>
+        <div class="flip-card">
+            <div class="flip-card-inner">
+                <div class="flip-card-front">
+                    <p class="title">Nearest Outlet Location</p>
+                    <p><img src="Pictures/Nearest Outlet Location.png" alt=""></p>
+                </div>
+                <div class="flip-card-back">
+                    <p>Find the closest gas outlet to request and collect your cylinders conveniently.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section class="steps" id="HowItWorks">
+        <h1 class="steps-title">How It Works</h1>
+        <div class="steps-grid">
+            <div class="step">
+                <div class="step-num">1</div>
+                <h3>Register</h3>
+                <p>Sign up with your NIC, phone number, or email.</p>
+            </div>
+            <div class="step">
+                <div class="step-num">2</div>
+                <h3>Request gas</h3>
+                <p>Choose your cylinder size, outlet, and collection day.</p>
+            </div>
+            <div class="step">
+                <div class="step-num">3</div>
+                <h3>Collect with your token</h3>
+                <p>Show your token at the outlet and pick up your cylinder.</p>
+            </div>
+        </div>
+    </section>
+
+    <section class="About" id="About">
+        <h1 class="About_title">About Us</h1>
+        <p class="About_p">Welcome to GasByGas, your trusted partner in efficient LP gas distribution across Sri Lanka. We are dedicated to simplifying the process of requesting and delivering gas cylinders for households and businesses alike. Our innovative platform allows customers to manage gas requests, track tokens, and receive real-time updates, ensuring convenience and transparency every step of the way.
+
+            At GasByGas, we prioritize reliability, security, and customer satisfaction. Whether you're a consumer or an outlet manager, our user-friendly system is designed to meet your needs seamlessly. Join us as we revolutionize gas distribution with technology-driven solutions tailored for a better experience.
+            
+            <br><br><b>GasByGas — Making gas delivery effortless, secure, and accessible for everyone.</b></p>
+    </section>
+    <section class="Contact" id="Contact">
+        <h1 class="Contact_title">Contact Us</h1>
+        <p class="Contact_p">We’re here to assist you! Reach out to us for any inquiries, support, or feedback.</p>
+        <div class="C_icon">
+            <img src="Pictures/email.png" alt="email">
+            <img src="Pictures/Facebook.png" alt="Facebook">
+            <img src="Pictures/Instagram.png" alt="Instagram">
+            <img src="Pictures/youtube.png" alt="youtube">
+            <img src="Pictures/whatsapp.png" alt="whatsapp">
+        </div>
+    </section>
+    <footer>
+        <div class="footer">
+            <div class="footer_details">
+                <p>GasByGas Distribution Pvt. Ltd.</p>
+                <p>123 Main Street, Colombo 01, Sri Lanka</p>
+                <p>Hotline: +94 77 123 4567</p>
+                <p>info@gasbygas.lk</p>
+            </div>
+            <div class="footer_C">
+                <p>All rights reserved&copy; Copyright</p>
+            </div>
+        </div>
+    </footer>    
+</body>
+</html>

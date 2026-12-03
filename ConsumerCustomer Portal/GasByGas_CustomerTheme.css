@@ -1,0 +1,412 @@
+/* =========================================================
+   GASBYGAS CUSTOMER PORTAL: navy and amber theme
+   ========================================================= */
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+html {
+    scroll-behavior: smooth;
+    scroll-padding-top: 5rem;
+}
+
+body {
+    font-family: Arial, Helvetica, sans-serif;
+    line-height: 1.6;
+    background: #f5f7fb;
+    color: #092b52;
+}
+
+/* ---------- NAVIGATION BAR ---------- */
+.nav-bar {
+    position: sticky;
+    top: 0;
+    z-index: 1000;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 12px;
+    padding: 10px 5%;
+    background: rgba(255, 255, 255, 0.96);
+    backdrop-filter: blur(12px);
+    box-shadow: 0 3px 12px rgba(0, 0, 0, 0.12);
+}
+
+.logo img {
+    height: 50px;
+    width: auto;
+}
+
+.nav-links ul {
+    list-style: none;
+    display: flex;
+    gap: 20px;
+}
+
+.nav-links ul li a {
+    text-decoration: none;
+    color: #092b52;
+    font-weight: 600;
+    padding: 6px 12px;
+    border-radius: 6px;
+    transition: background-color 0.3s ease, color 0.3s ease;
+}
+
+.nav-links ul li a:hover {
+    background: #f5a900;
+    color: #052b58;
+}
+
+.search-bar {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+}
+
+.search-bar input[type="text"] {
+    padding: 7px 10px;
+    border: 1px solid #cbd3df;
+    border-radius: 6px;
+    outline: none;
+}
+
+.search-bar input[type="text"]:focus {
+    border-color: #f5a900;
+}
+
+.search-bar .search {
+    padding: 7px 14px;
+    border: none;
+    border-radius: 6px;
+    background: #f5a900;
+    color: #052b58;
+    font-weight: bold;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+.search-bar .search:hover {
+    background: #07366d;
+    color: #ffffff;
+}
+
+/* ---------- HERO ---------- */
+header {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    min-height: 70vh;
+    padding: 60px 8%;
+    text-align: center;
+    color: #ffffff;
+    background:
+        radial-gradient(circle at 85% 15%, rgba(245, 169, 0, 0.45), transparent 38%),
+        radial-gradient(circle at 10% 90%, rgba(11, 155, 138, 0.35), transparent 40%),
+        linear-gradient(135deg, #064b91, #052b58);
+}
+
+header .title {
+    font-size: 56px;
+    color: #ffffff;
+}
+
+header .sub_title {
+    font-size: 20px;
+    font-style: italic;
+    color: #ffbd24;
+    margin: 18px 0;
+}
+
+header .p {
+    font-size: 18px;
+    max-width: 760px;
+    margin: 10px auto 26px;
+    color: #e6eefa;
+}
+
+.Gas_Requests {
+    background: #f5a900;
+    color: #052b58;
+    font-weight: bold;
+    font-size: 16px;
+    border: none;
+    border-radius: 30px;
+    padding: 14px 32px;
+    cursor: pointer;
+    box-shadow: 0 8px 20px rgba(0, 0, 0, 0.3);
+    transition: 0.3s;
+}
+
+.Gas_Requests:hover {
+    background: #ffffff;
+    transform: translateY(-3px);
+}
+
+/* ---------- SECTIONS ---------- */
+section {
+    padding: 50px 5%;
+}
+
+.title {
+    text-align: center;
+    font-size: 2.4rem;
+    color: #07366d;
+    margin-bottom: 24px;
+}
+
+.title::after {
+    content: "";
+    display: block;
+    width: 90px;
+    height: 4px;
+    background: #f5a900;
+    border-radius: 4px;
+    margin: 12px auto 0;
+}
+
+header .title::after {
+    width: 120px;
+}
+
+/* ---------- GAS REQUEST FORM ---------- */
+.Gas_Requests_container {
+    max-width: 820px;
+    margin: 0 auto;
+    padding: 32px;
+    background: #ffffff;
+    border-top: 6px solid #f5a900;
+    border-radius: 17px;
+    box-shadow: 0 10px 25px rgba(0, 0, 0, 0.12);
+}
+
+.Gas_Requests_container h1 {
+    text-align: center;
+    color: #07366d;
+    margin-bottom: 24px;
+}
+
+.form-grid {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 20px;
+}
+
+.form-grid .form-group:first-child {
+    grid-column: 1 / -1;
+}
+
+.form-group {
+    display: flex;
+    flex-direction: column;
+    gap: 6px;
+}
+
+.form-group label {
+    font-weight: bold;
+    color: #07366d;
+}
+
+.form-group input,
+.form-group select {
+    width: 100%;
+    padding: 12px;
+    font-size: 1rem;
+    color: #092b52;
+    background: #ffffff;
+    border: 1.5px solid #cbd3df;
+    border-radius: 10px;
+    outline: none;
+    transition: border-color 0.2s, box-shadow 0.2s;
+}
+
+.form-group input:focus,
+.form-group select:focus {
+    border-color: #f5a900;
+    box-shadow: 0 0 0 3px rgba(245, 169, 0, 0.25);
+}
+
+.form-group input[readonly] {
+    background: #eef2f8;
+    color: #414d5c;
+}
+
+.btn_request {
+    margin-top: 24px;
+    margin-right: 10px;
+    padding: 13px 30px;
+    font-size: 1rem;
+    font-weight: bold;
+    color: #ffffff;
+    background: #07366d;
+    border: none;
+    border-radius: 30px;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+.btn_request:hover {
+    background: #f5a900;
+    color: #052b58;
+}
+
+.btn_request[type="reset"] {
+    background: transparent;
+    color: #07366d;
+    border: 2px solid #07366d;
+}
+
+.btn_request[type="reset"]:hover {
+    background: #e0533d;
+    border-color: #e0533d;
+    color: #ffffff;
+}
+
+.hidden {
+    display: none;
+}
+
+#messageBox {
+    margin-top: 16px;
+    padding: 12px;
+    border-radius: 8px;
+    background: #e8f6f3;
+    color: #066a5f;
+}
+
+/* ---------- TOKEN ---------- */
+.token-card {
+    max-width: 520px;
+    margin: 0 auto;
+    padding: 28px;
+    background: #ffffff;
+    border-top: 6px solid #0b9b8a;
+    border-radius: 17px;
+    box-shadow: 0 10px 25px rgba(0, 0, 0, 0.12);
+}
+
+.token-card h2 {
+    color: #07366d;
+    margin-bottom: 14px;
+}
+
+.token-details p {
+    color: #414d5c;
+    margin-bottom: 8px;
+}
+
+.token-details + .token-details {
+    border-top: 1px solid #dce4ec;
+    margin-top: 14px;
+    padding-top: 14px;
+}
+
+.token-details strong {
+    color: #07366d;
+}
+
+/* ---------- OUTLET LOCATION ---------- */
+.Outlet_location {
+    background: #ffffff;
+    text-align: center;
+}
+
+.Outlet_location > p {
+    color: #414d5c;
+    margin-bottom: 16px;
+}
+
+.location {
+    width: 100%;
+    max-width: 520px;
+    padding: 13px 16px;
+    font-size: 1rem;
+    border: 1.5px solid #cbd3df;
+    border-radius: 30px;
+    outline: none;
+    transition: border-color 0.2s, box-shadow 0.2s;
+}
+
+.location:focus {
+    border-color: #f5a900;
+    box-shadow: 0 0 0 3px rgba(245, 169, 0, 0.25);
+}
+
+#display {
+    margin-top: 20px;
+    overflow-x: auto;
+    text-align: left;
+}
+
+/* ---------- HISTORY AND RESULT TABLES ---------- */
+.History {
+    text-align: center;
+}
+
+.History > p {
+    color: #414d5c;
+}
+
+table {
+    width: 100%;
+    margin: 20px 0;
+    border-collapse: collapse;
+    background: #ffffff;
+    box-shadow: 0 6px 16px rgba(0, 0, 0, 0.08);
+}
+
+table, th, td {
+    border: 1px solid #dfe5ee;
+}
+
+th {
+    background: #07366d;
+    color: #ffffff;
+    font-weight: bold;
+}
+
+th, td {
+    padding: 12px;
+    text-align: left;
+}
+
+tr:nth-child(even) {
+    background: #f5f7fb;
+}
+
+tr:hover {
+    background: #fff4d6;
+}
+
+/* ---------- RESPONSIVE ---------- */
+@media (max-width: 768px) {
+    .nav-bar {
+        flex-direction: column;
+        align-items: flex-start;
+    }
+
+    .nav-links ul {
+        flex-direction: column;
+        gap: 8px;
+    }
+
+    .search-bar {
+        width: 100%;
+    }
+
+    .search-bar input[type="text"] {
+        width: 100%;
+    }
+
+    header .title {
+        font-size: 38px;
+    }
+
+    .form-grid {
+        grid-template-columns: 1fr;
+    }
+}
